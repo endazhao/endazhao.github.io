@@ -28,7 +28,7 @@ export const publications: Publication[] = [
     links: [
       { label: "Paper", href: "https://aclanthology.org/2025.emnlp-main.1285/" },
       { label: "PDF", href: "https://aclanthology.org/2025.emnlp-main.1285.pdf" },
-      { label: "Code", href: "https://github.com/SiyuanWang/Neural-Image-Search" },
+      { label: "Code", href: "https://github.com/SiyuanWangw/Informativeness-Search" },
     ],
   },
 ];
